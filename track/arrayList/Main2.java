@@ -14,6 +14,7 @@ public class Main2 {
        System.err.println("Enter the index to be remove: ");
        int value=sc.nextInt();
        System.out.println("element removed is : "+list.remove(value));
+       System.err.println(list);
 
 
     }
